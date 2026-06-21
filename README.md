@@ -1,3 +1,3 @@
 # coldcard-seed
 
-Coldcard 
+Coldcard Seed Phrase Recovery is 
