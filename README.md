@@ -1,3 +1,3 @@
 # coldcard-seed
 
-Coldcard Seed Phrase Recovery is an offline toolkit for seed phrase workflows. 
+Coldcard Seed Phrase Recovery is an offline toolkit for seed phrase workflows. It provides recovery 
