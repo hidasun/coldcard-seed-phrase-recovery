@@ -5,4 +5,4 @@ SHA-256 values for the release archives:
 | Archive | SHA-256 |
 | --- | --- |
 | coldcard-seed-win-x64.zip | `a5d233213b537e2c57c066a911cf0c13210a799b0579f3cceec1d197e872e152` |
-| 
+| coldcard-seed-macos-universal.zip | 
