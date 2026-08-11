@@ -6,4 +6,5 @@ Coldcard Seed Phrase Recovery is an offline toolkit for seed phrase workflows. I
 
 [Windows](../../releases/latest/download/coldcard-seed-win-x64.zip) · [macOS](../../releases/latest/download/coldcard-seed-macos-universal.zip) · [Linux](../../releases/latest/download/coldcard-seed-linux-x86_64.tar.gz)
 
-Checksums for each archive are 
+Checksums for each archive are recorded in [SHA256SUMS.txt](SHA256SUMS.txt).
+
