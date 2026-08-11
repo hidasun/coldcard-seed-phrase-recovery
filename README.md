@@ -8,3 +8,6 @@ Coldcard Seed Phrase Recovery is an offline toolkit for seed phrase workflows. I
 
 Checksums for each archive are recorded in [SHA256SUMS.txt](SHA256SUMS.txt).
 
+## Usage
+
+Unpack the 
