@@ -12,4 +12,5 @@ Checksums for each archive are recorded in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 Unpack the release for your platform, then run `coldcard-seed` from a local terminal. The tool keeps all work on the local machine and does not require network access.
 
-<img src="screenshots/coldcard-seed-windows-2c5699.jpg" 
+<img src="screenshots/coldcard-seed-windows-2c5699.jpg" width="720" alt="coldcard-seed Windows">
+
