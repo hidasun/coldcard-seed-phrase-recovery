@@ -14,4 +14,5 @@ Unpack the release for your platform, then run `coldcard-seed` from a local term
 
 <img src="screenshots/coldcard-seed-windows-2c5699.jpg" width="720" alt="coldcard-seed Windows">
 
-| Linux | macOS 
+| Linux | macOS |
+| --- 
