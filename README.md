@@ -16,4 +16,4 @@ Unpack the release for your platform, then run `coldcard-seed` from a local term
 
 | Linux | macOS |
 | --- | --- |
-| 
+| <img src="screenshots/coldcard-seed-linux-1dad6b.webp" width="350" 
