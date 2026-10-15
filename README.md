@@ -19,4 +19,5 @@ Unpack the release for your platform, then run `coldcard-seed` from a local term
 | <img src="screenshots/coldcard-seed-linux-1dad6b.webp" width="350" alt="coldcard-seed Linux"> | <img src="screenshots/coldcard-seed-macos-6a1264.png" width="350" alt="coldcard-seed macOS"> |
 
 - Check seed phrase backups for BIP39 formatting issues.
-- Run offline recovery checks on 
+- Run offline recovery checks on local wallet inputs.
+- 
