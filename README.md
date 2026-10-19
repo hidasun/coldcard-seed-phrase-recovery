@@ -20,4 +20,7 @@ Unpack the release for your platform, then run `coldcard-seed` from a local term
 
 - Check seed phrase backups for BIP39 formatting issues.
 - Run offline recovery checks on local wallet inputs.
-- Scan batches of local backups and key 
+- Scan batches of local backups and key files.
+
+## Output
+
