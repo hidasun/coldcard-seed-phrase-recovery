@@ -24,3 +24,6 @@ Unpack the release for your platform, then run `coldcard-seed` from a local term
 
 ## Output
 
+![coldcard-seed verification output](screenshots/coldcard-seed-view1-3f0a93.webp)
+
+Each 
