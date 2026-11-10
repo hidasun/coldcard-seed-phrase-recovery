@@ -26,4 +26,4 @@ Unpack the release for your platform, then run `coldcard-seed` from a local term
 
 ![coldcard-seed verification output](screenshots/coldcard-seed-view1-3f0a93.webp)
 
-Each run prints a concise status summary and writes results to the selected output path. For repeatable jobs, save the command arguments in a local script and keep input files in a dedicated folder. Check the 
+Each run prints a concise status summary and writes results to the selected output path. For repeatable jobs, save the command arguments in a local script and keep input files in a dedicated folder. Check the exit status and 
