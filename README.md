@@ -31,4 +31,5 @@ Each run prints a concise status summary and writes results to the selected outp
 ## Limitations
 
 - Reads only local backups and supplied text inputs.
-- Validation confirms format and not wallet 
+- Validation confirms format and not wallet ownership.
+- Protect 
