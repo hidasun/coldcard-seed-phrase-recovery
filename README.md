@@ -36,3 +36,4 @@ Each run prints a concise status summary and writes results to the selected outp
 
 ## License
 
+Released under the MIT 
