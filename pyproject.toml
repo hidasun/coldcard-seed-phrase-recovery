@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coldcard-seed-phrase-recovery"
+version = "1.0.0"
+description = "Offline recovery, BIP39 format validation and batch scanning of wallet backups and keys."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["coldcard seed phrase", "bip39", "recovery"]
+
+[project.scripts]
+coldcard-seed = "app.main:main"
+
+[tool.setuptools]
+packages = ["app"]
